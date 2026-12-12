@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T10:00:00.235Z",
+ "generatedAt": "2026-12-12T10:00:00.452Z",
  "jobs": [
   {
    "id": "j-4d6da682bc",
@@ -56,12 +56,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -162,12 +162,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-07T10:00:00.974Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -241,12 +241,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-11-13T04:31:36.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -347,12 +347,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Zrcher-Kantonalbank-Fullstack-Software-Engineer-mit-DevOps-Mindset-a-80--100",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-12-02T10:02:08.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 35,
@@ -369,46 +369,6 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 120'000 - 140'000 per year\n\nRequirements:\n- Ausbildung in Informatik auf Stufe HF, FH oder Universität oder mehrjährige relevante Berufserfahrung\n- Mind. 3 Jahre Erfahrung im Software Engineering / Fullstack Development\n- Erfahrung in den letzten drei Jahren in mindestens einem der Bereiche Client Onboarding, digitale Produktabschlüsse oder Client Lifecycle Management\n- Zwingend: Sehr gute Kenntnisse in Java, Spring und JPA/Hibernate sowie mit JavaScript / TypeScript\n- Teamorientierte und kommunikative Persönlichkeit mit echtem DevOps- und Ownership-Mindset\n- Fliessende Deutschkenntnisse auf mindestens C1-Niveau sowie Verständnis von Schweizerdeutsch\n\nResponsibilities:\n- Entwicklung moderner digitaler Services für Client Onboarding, digitale Produktabschlüsse und Client Lifecycle Management\n- End-to-End-Verantwortung von der Anforderungsanalyse über Entwicklung und Testing bis zur Betreuung der selbst entwickelten Lösungen im Betrieb\n- Zusammenarbeit mit Business Engineers, Product Owner und Architekt:innen bei der Erarbeitung technischer Lösungen\n- Refinement und Umsetzung von Stories inklusive Aufwandsschätzungen und Sprint-Planung im agilen Umfeld\n- Fullstack-Entwicklung mit Schwerpunkt auf Java, Spring und JPA/Hibernate im Backend sowie TypeScript/JavaScript mit Angular im Frontend\n- Analyse von Incidents und kontinuierliche Weiterentwicklung der Anwendungen und Betriebsprozesse\n- Du gestaltest Services und technische Lösungsvarianten aktiv mit und berätst den"
-  },
-  {
-   "id": "j-9baf041490",
-   "title": "Agentic Software Engineer",
-   "employer": "Mercedes-Benz Automobil AG (Merbag)",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Schlieren",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://swissdevjobs.ch/jobs/Mercedes-Benz-Automobil-AG-Merbag-Agentic-Software-Engineer",
-   "original": false,
-   "sources": [
-    {
-     "kind": "swissdevjobs",
-     "url": "https://swissdevjobs.ch/jobs/Mercedes-Benz-Automobil-AG-Merbag-Agentic-Software-Engineer",
-     "seenAt": "2026-11-27T10:00:00.949Z"
-    }
-   ],
-   "postedAt": "2026-11-26T17:55:44.000Z",
-   "firstSeen": "2026-11-27T10:00:00.949Z",
-   "lastSeen": "2026-11-27T10:00:00.949Z",
-   "online": false,
-   "tier": null,
-   "score": 30,
-   "junior": false,
-   "stack": [
-    "c#",
-    ".net",
-    "sql",
-    "azure",
-    "git"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Salary: CHF 50'000 - 80'000 per year\n\nRequirements:\n- Abgeschlossenes Studium in Informatik oder vergleichbare Ausbildung\n- Mehrjährige Berufserfahrung in der professionellen Softwareentwicklung\n- Sehr gute Kenntnisse in .NET Core / Angular und Erfahrung in der Entwicklung produktiv eingesetzter Anwendungen\n- Praktische Erfahrung mit AI-gestützter Softwareentwicklung und Agentic Coding, die über reine Code Completion hinausgeht\n- Erfahrung mit modernen AI Coding Tools und Agents wie beispielsweise GitHub Copilot, Code, Cursor oder vergleichbaren Lösungen\n- Erfahrung oder ausgeprägtes Interesse daran, Agentic-Coding-Methoden und -Standards nicht nur anzuwenden, sondern aktiv aufzubauen und weiterzuentwickeln\n- Fähigkeit, fachliche Anforderungen präzise zu analysieren, zu strukturieren und in geeignete Spezifikationen zu überführen\n- Erfahrung mit Webtechnologien wie REST APIs\n- Kenntnisse in MS SQL Server und Entity Framework\n- Erfahrung mit Azure DevOps, Git, CI/CD und automatisiertem Testing\n- Fundiertes Verständnis von Software-Architekturen, Design Patterns und modernen Engineering-Praktiken\n- Fähigkeit, AI-generierten Code technisch zu verstehen und hinsichtlich Funktionalität, Architektur, Wartbarkeit, Performance und Sicherheit fundiert zu beurteilen\n- Freude daran, neue Technologien praktisch zu erproben und daraus nachhaltige Entwicklungsstandards abzuleiten\n- Selbstständige, strukturierte und lösungsorientierte Arbeitsweise mit hoher Eigenverantwortung\n- Ausgeprägtes"
   },
   {
    "id": "j-f9dcd9fb5f",
@@ -469,12 +429,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/healthinal-Fullstack-Software-Engineer-80-100",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-11-23T23:00:00.000Z",
    "firstSeen": "2026-11-12T10:00:00.697Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 30,
@@ -626,12 +586,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -710,7 +670,7 @@
    "postedAt": "2026-11-26T07:01:14.000Z",
    "firstSeen": "2026-11-13T10:00:00.347Z",
    "lastSeen": "2026-12-11T10:00:00.235Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 25,
    "junior": false,
@@ -782,12 +742,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -917,12 +877,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -952,12 +912,12 @@
     {
      "kind": "company",
      "url": "https://jobs.stadt-zuerich.ch/job/Software-Entwicklerin/1378064957/",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-21T10:00:01.184Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": 1,
    "score": 15,
@@ -1143,12 +1103,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_ALLpb3NZwHecFGs7kQ",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-28T10:00:00.482Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": 1,
    "score": 10,
@@ -1174,12 +1134,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1207,12 +1167,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2025-11-13T23:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1241,12 +1201,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Migros-Genossenschafts-Bund-Software-Engineer-Microsoft-Power-Platform",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-12T10:00:00.452Z"
     }
    ],
    "postedAt": "2026-01-15T10:10:33.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-12T10:00:00.452Z",
    "online": true,
    "tier": null,
    "score": 5,
