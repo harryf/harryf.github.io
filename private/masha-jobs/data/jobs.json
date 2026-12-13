@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T10:00:00.452Z",
+ "generatedAt": "2026-12-13T10:00:01.152Z",
  "jobs": [
   {
    "id": "j-4d6da682bc",
@@ -56,12 +56,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -162,12 +162,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-07T10:00:00.974Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -241,12 +241,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-11-13T04:31:36.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -330,6 +330,52 @@
    "excerpt": "Salary: CHF 85'000 - 100'000 per year\n\nRequirements:\n- Erfolgreich abgeschlossenes Studium in Informatik oder Wirtschaftsinformatik\n- Erste technische Praxiserfahrung ist ein Plus, sei es durch einen Job oder durch Studienprojekte\n- Du gehst mit Biss an Herausforderungen, die andere lieber liegen lassen\n- Professionelles Auftreten und sehr gute Deutsch- und Englischkenntnisse\n- Bereitschaft, 1 bis 3 Mal pro Woche vor Ort beim Kunden zu arbeiten (Zürich, Bern, Luzern, Basel)\n-\n\nResponsibilities:\n- Du arbeitest in einem Projektteam beim Kunden, gemeinsam mit dessen Mitarbeitenden und weiteren ipt’lern\n- Du entwickelst hands-on individuelle Lösungen rund um Cloud, API Management, Fullstack Applikationen oder Datenplattformen\n- Dabei arbeitest du mit führenden Technologien wie Microsoft Azure, AWS, Confluent oder Databricks\n- Dein erstes ipt-Projekt suchen wir gemeinsam mit dir, passend zu deinen Interessen und Stärken\n-\n\nTechnologies:\n- API\n- AWS\n- Azure\n- Cloud\n- Databricks\n- Fullstack\n- REST\n- Backend\n- Frontend\n- Java\n- Kafka\n- Security\n\nMore:\n\nDu hast gerade dein Studium abgeschlossen und schon zehn Jahre Erfahrung als Senior Engineer? Just kidding. We hire for attitude and train for skills. Du bringst Drive, Freude am Kundenkontakt, ein Herz für Tech und den Kopf für komplexe Probleme mit - den Rest bringen wir dir bei. Wer 'wir' sind? Eine Schweizer IT-Consulting-Firma mit über 270 Mitarbeitenden. Seit 1996 entwickeln wir gemeinsam mit unseren Kunden in der Deutschschweiz "
   },
   {
+   "id": "j-9ef92e9cda",
+   "title": "Softwareentwickler/in, 80-100%, Zürich",
+   "employer": "3ap",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://swissdevjobs.ch/jobs/3ap-Softwareentwicklerin-80-100-Zrich",
+   "original": false,
+   "sources": [
+    {
+     "kind": "swissdevjobs",
+     "url": "https://swissdevjobs.ch/jobs/3ap-Softwareentwicklerin-80-100-Zrich",
+     "seenAt": "2026-12-13T10:00:01.152Z"
+    }
+   ],
+   "postedAt": "2026-12-12T23:00:00.000Z",
+   "firstSeen": "2026-12-13T10:00:01.152Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
+   "online": true,
+   "tier": null,
+   "score": 40,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring boot",
+    "spring",
+    "react",
+    "postgresql",
+    "docker",
+    "azure",
+    "scrum"
+   ],
+   "green": [
+    "code-review",
+    "scrum-team"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Salary: CHF 100'000 - 125'000 per year\n\nRequirements:\n- 👀 Was wir suchen\n- mindestens 5 Jahre Erfahrung als Java-Softwareentwickler/in\n- abgeschlossene Hochschulausbildung in Informatik oder einer verwandten Fachrichtung\n- fliessende Deutsch- und Englischkenntnisse\n- Kenntnisse in weiteren modernen Technologien wie Spring Boot, Micronaut, Node.js, PostgreSQL und React/Angular/Vue\n- Bereitschaft, in einem KI-gestützten Setup zu arbeiten und KI-Tools gezielt im Entwicklungsalltag einzusetzen\n- gezielter Einsatz von GIFs & Emojis in Slack 🙂\n\nResponsibilities:\n- Wir sind ein agiles Schweizer Software-Entwicklungsunternehmen mit Standorten in Zürich, Belgrad und Kruševac. Mit unserem einzigartigen «In a Box»-Ansatz unterstützen wir unsere Kunden dabei, Innovationen einzuführen und ihre digitale Transformation erfolgreich zu meistern. Bist du bereit, mit uns an innovativen Projekten zu arbeiten und die Digitalisierung der Schweiz voranzutreiben?\n- Für diese Rolle suchen wir eine/n Softwareentwickler/in mit Erfahrung in der Backend- und Frontend-Entwicklung und Freude an der Zusammenarbeit mit Kunden.\n- 💪🏻 Was du tun wirst\n- Du arbeitest aktiv an der Entwicklung anspruchsvoller und moderner Softwarelösungen mit.\n- Gemeinsam mit unseren Kunden und deinem Scrum-Team gestaltest du qualitativ hochstehende, skalierbare und sichere technische Lösungen.\n- Als Teammitglied spielst du eine zentrale Rolle – von der Konzeption bis zum Betrieb der Software.\n- Im Scrum-Team übernimmst du vie"
+  },
+  {
    "id": "j-eabf10f200",
    "title": "Fullstack Software Engineer mit DevOps Mindset (a) (80 – 100%)",
    "employer": "Zürcher Kantonalbank",
@@ -347,12 +393,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Zrcher-Kantonalbank-Fullstack-Software-Engineer-mit-DevOps-Mindset-a-80--100",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-12-02T10:02:08.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 35,
@@ -429,12 +475,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/healthinal-Fullstack-Software-Engineer-80-100",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-11-23T23:00:00.000Z",
    "firstSeen": "2026-11-12T10:00:00.697Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 30,
@@ -480,7 +526,7 @@
    "postedAt": "2026-11-11T00:00:00.000Z",
    "firstSeen": "2026-11-12T10:00:00.697Z",
    "lastSeen": "2026-12-11T10:00:00.235Z",
-   "online": true,
+   "online": false,
    "tier": 2,
    "score": 28,
    "junior": false,
@@ -555,7 +601,7 @@
    "postedAt": "2026-10-09T00:00:00.000Z",
    "firstSeen": "2026-10-09T09:00:01.274Z",
    "lastSeen": "2026-12-11T10:00:00.235Z",
-   "online": true,
+   "online": false,
    "tier": 2,
    "score": 28,
    "junior": false,
@@ -586,12 +632,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -713,7 +759,7 @@
    "postedAt": "2026-10-12T00:00:00.000Z",
    "firstSeen": "2026-09-28T13:22:29.547Z",
    "lastSeen": "2026-12-11T10:00:00.235Z",
-   "online": true,
+   "online": false,
    "tier": 2,
    "score": 23,
    "junior": false,
@@ -742,12 +788,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -812,12 +858,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Porto/Java-and-React-Software-Engineer_JR100891",
-     "seenAt": "2026-12-11T10:00:00.235Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-10-04T09:00:01.231Z",
-   "lastSeen": "2026-12-11T10:00:00.235Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": 2,
    "score": 18,
@@ -877,12 +923,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -912,12 +958,12 @@
     {
      "kind": "company",
      "url": "https://jobs.stadt-zuerich.ch/job/Software-Entwicklerin/1378064957/",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-21T10:00:01.184Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": 1,
    "score": 15,
@@ -1103,12 +1149,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_ALLpb3NZwHecFGs7kQ",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-28T10:00:00.482Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": 1,
    "score": 10,
@@ -1134,12 +1180,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1173,7 +1219,7 @@
    "postedAt": "2025-11-13T23:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
    "lastSeen": "2026-12-12T10:00:00.452Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 5,
    "junior": false,
@@ -1201,12 +1247,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Migros-Genossenschafts-Bund-Software-Engineer-Microsoft-Power-Platform",
-     "seenAt": "2026-12-12T10:00:00.452Z"
+     "seenAt": "2026-12-13T10:00:01.152Z"
     }
    ],
    "postedAt": "2026-01-15T10:10:33.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-12T10:00:00.452Z",
+   "lastSeen": "2026-12-13T10:00:01.152Z",
    "online": true,
    "tier": null,
    "score": 5,
