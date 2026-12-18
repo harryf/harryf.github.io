@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T10:00:06.479Z",
+ "generatedAt": "2026-12-18T10:00:00.661Z",
  "jobs": [
   {
    "id": "j-4d6da682bc",
@@ -56,12 +56,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -162,12 +162,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-07T10:00:00.974Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -184,6 +184,46 @@
    "red": [],
    "assessment": null,
    "excerpt": "chevron_left\nÜbersicht\nFull-Stack Softwareentwickler:in (m/w/d)\n80%-100%, Zürich, unbefristet\nprint\nDrucken\nDie ETH Zürich ist eine der weltweit führenden technisch-naturwissenschaftlichen Hochschulen und bietet spannende Arbeitsplätze in Lehre, Forschung und unterstützenden Funktionen. Das KOF Institut (Departement D-MTEC) an der ETH Zürich – ist das führende akademische Institut der Schweiz für angewandte Wirtschaftsforschung in der Schweiz. Das KOF verbindet unabhängige, politikrelevante Forschung mit regelmässigen Konjunkturumfragen, Wirtschaftsanalysen und Prognosen. Es bietet ein kooperatives Forschungsumfeld, in dem sich akademische Forschung und angewandte Wirtschaftswissenschaft gegenseitig bereichern.\nUnser kleines, spezialisiertes IT-Team ist direkt in die KOF eingebettet. Im Fachbereich «Digitale Systeme und Transformation» entwickeln und betreiben wir massgeschneiderte Anwendungen und Dateninfrastrukturen. Sie bilden die Grundlage für die Erhebung und Analyse Schweizer Wirtschaftsdaten.\nProjekthintergrund\nWir suchen ab sofort oder nach Vereinbarung eine:n Full-Stack-Softwareentwickler:in, die oder der selbstständig und lösungsorientiert unsere Umfrage- und Prognoseanwendungen modernisiert und weiterentwickelt. Du übernimmst die technische Verantwortung, von der Anforderungsklärung über Konzeption und Umsetzung bis zu Wartung und Weiterentwicklung. Übergreifende Architekturentscheidungen und Prioritäten stimmst Du mit dem Team ab. Dein Schwerpunkt liegt auf der So"
+  },
+  {
+   "id": "j-58d35752b6",
+   "title": "Research Software Engineer 80%-100%, Zurich, fixed-term 18.12.2026 | Institute of Terrestrial Ecosystem Services",
+   "employer": "ETH Zürich",
+   "employerId": "eth-zuerich",
+   "newEmployer": false,
+   "place": "Zurich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jRhanvsZNW9NHL8bNA",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jRhanvsZNW9NHL8bNA",
+     "seenAt": "2026-12-18T10:00:00.661Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "online": true,
+   "tier": 1,
+   "score": 45,
+   "junior": false,
+   "stack": [
+    "typescript",
+    "react",
+    "postgresql",
+    "docker",
+    "git"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "chevron_left\nÜbersicht\nResearch Software Engineer\n80%-100%, Zurich, fixed-term\nprint\nDrucken\nThe Forest Resources and Management (FORM) Group at ETH Zurich conducts cutting-edge research at the intersection of forest ecology, remote sensing, and machine learning. We develop data-driven methods and digital platforms to monitor, model, and sustainably manage forest ecosystems. To support our research and external collaborations, we are looking for a dedicated Research Software Engineer to take ownership of our core research software platforms and multi-terabyte geospatial data infrastructure.\nProject background\nIn this role, you will lead the ongoing development and operation of a geospatial platform serving both academic researchers and external partners such as Swiss cantons and enterprise stakeholders. Working closely with forest ecologists, machine learning researchers, and institutional partners, you will bridge the gap between scientific modeling and scalable, reliable software engineering. You will design and run the data infrastructure and processing pipelines behind our forest monitoring products. You will work closely with forest ecologists, machine learning researchers, forest practitioners and institutional partners. You will take full ownership of the quality of your results and turn FORM research into digital products that partners use in their daily work.\nThe position is initially limited to two years, with the possibility of extension for up to five years and a "
   },
   {
    "id": "j-5827fae814",
@@ -241,12 +281,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-12-16T09:57:06.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -347,12 +387,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/3ap-Softwareentwicklerin-80-100-Zrich",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-12-12T23:00:00.000Z",
    "firstSeen": "2026-12-13T10:00:01.152Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -393,12 +433,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Zrcher-Kantonalbank-Fullstack-Software-Engineer-mit-DevOps-Mindset-a-80--100",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-12-02T10:02:08.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 35,
@@ -475,12 +515,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/healthinal-Fullstack-Software-Engineer-80-100",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-12-16T02:09:19.000Z",
    "firstSeen": "2026-11-12T10:00:00.697Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 30,
@@ -632,12 +672,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -788,12 +828,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -923,12 +963,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -958,12 +998,12 @@
     {
      "kind": "company",
      "url": "https://jobs.stadt-zuerich.ch/job/Software-Entwicklerin/1378064957/",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-21T10:00:01.184Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": 1,
    "score": 15,
@@ -1149,12 +1189,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_ALLpb3NZwHecFGs7kQ",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-28T10:00:00.482Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": 1,
    "score": 10,
@@ -1180,12 +1220,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1247,12 +1287,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Migros-Genossenschafts-Bund-Software-Engineer-Microsoft-Power-Platform",
-     "seenAt": "2026-12-17T10:00:06.479Z"
+     "seenAt": "2026-12-18T10:00:00.661Z"
     }
    ],
    "postedAt": "2026-01-15T10:10:33.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-17T10:00:06.479Z",
+   "lastSeen": "2026-12-18T10:00:00.661Z",
    "online": true,
    "tier": null,
    "score": 5,
