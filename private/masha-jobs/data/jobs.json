@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T10:00:00.661Z",
+ "generatedAt": "2026-12-19T10:00:00.931Z",
  "jobs": [
   {
    "id": "j-4d6da682bc",
@@ -56,12 +56,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -162,12 +162,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-07T10:00:00.974Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -203,12 +203,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jRhanvsZNW9NHL8bNA",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-18T10:00:00.661Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -281,12 +281,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-12-16T09:57:06.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -387,12 +387,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/3ap-Softwareentwicklerin-80-100-Zrich",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-12-12T23:00:00.000Z",
    "firstSeen": "2026-12-13T10:00:01.152Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -433,12 +433,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Zrcher-Kantonalbank-Fullstack-Software-Engineer-mit-DevOps-Mindset-a-80--100",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-12-02T10:02:08.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 35,
@@ -515,12 +515,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/healthinal-Fullstack-Software-Engineer-80-100",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-12-16T02:09:19.000Z",
    "firstSeen": "2026-11-12T10:00:00.697Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 30,
@@ -544,6 +544,46 @@
    ],
    "assessment": null,
    "excerpt": "Salary: CHF 100'000 - 115'000 per year\n\nRequirements:\n- Abgeschlossenes Informatikstudium an FH, Uni oder ETH\n- Mehrjährige Erfahrung in der Full Stack (Web-) Entwicklung mit modernem Backend (Java/Kotlin mit Spring Boot) und Frontend (TypeScript/React). Erfahrung mit Docker und PostgreSQL ist ein Plus.\n- Erfahrung in der Planung und Umsetzung von technischen Projekten nach agilen Methoden (Scrum)\n- Freude an der Zusammenarbeit mit intern & extern Ansprechpartnern sowie gute Kommunikationsskills, Empathie & ein gesunder Sinn für Humor\n- Drive, um dich persönlich und fachlich zusammen mit uns weiterzuentwickeln\n- Sehr gute Deutschkenntnisse in Wort und Schrift (mind. C1),\n\nResponsibilities:\n- WAS DICH BEI UNS ERWARTET\n- Du entwickelst mit uns gemeinsam innovative und anspruchsvolle Softwarelösungen, die das Schweizer Gesundheitswesen einen Schritt weiterbringen.\n- Du arbeitest mit modernen Technologien in einem 9-köpfigen Development-Team, welches nicht nur über grosses technisches Know-how verfügt, sondern auch eine grosse Leidenschaft für smarte Software mitbringt, die wirklich etwas bewegt.Du hast die Chance, deine Fähigkeiten und Karriere in einem schnell wachsenden Unternehmen im Gesundheitswesen weiterzuentwickeln.\n- WAS DU BEI UNS MACHST\n- In der Rolle als Fullstack Software Engineer entwickelst du anspruchsvolle Softwarelösungen für bestehende, sowie neue Projekte und Produkte. Dabei konzipierst, designst, entwickelst, testest, dokumentierst und optimierst du und denks"
+  },
+  {
+   "id": "j-1cdcbd0fdc",
+   "title": "Software Engineer",
+   "employer": "OEKO-TEX AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zurich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://swissdevjobs.ch/jobs/OEKO-TEX-AG-Software-Engineer",
+   "original": false,
+   "sources": [
+    {
+     "kind": "swissdevjobs",
+     "url": "https://swissdevjobs.ch/jobs/OEKO-TEX-AG-Software-Engineer",
+     "seenAt": "2026-12-19T10:00:00.931Z"
+    }
+   ],
+   "postedAt": "2026-12-18T23:00:00.000Z",
+   "firstSeen": "2026-12-19T10:00:00.931Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [
+    "c#",
+    ".net",
+    "react",
+    "postgresql",
+    "azure"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Salary: CHF 100'000 - 120'000 per year\n\nRequirements:\n- 3+ years of professional experience in software development\n- Very good knowledge of C#/.NET and solid experience with React\n- Good understanding of software design principles\n- Experience with cloud platforms and relational databases\n- Strong problem-solving skills\n- Ownership mindset, open-minded and a team player\n- Fluent English\n\nResponsibilities:\n- Design, build, test and ship full-stack features in C#/.NET and React, from refinement to production\n- Take responsibility for topics, raise problems early and follow them through to completion\n- Work with the Product Owner and team to understand the business domain and turn it into clean, well-structured code within the teams bounded contexts\n- Write automated tests, review colleagues code and help keep the codebase maintainable\n- Collaborate with the team and, where needed, other teams on integrations between bounded contexts\n- Ship through continuous deployment with blue-green releases on GitHub Actions and Azure\n- Use Grafana to understand how features behave in production and fix security findings reported by Aikido\n\nTechnologies:\n- AI\n- Azure\n- C#\n- Claude Code\n- Cloud\n- GitHub\n- Grafana\n- Support\n- PostgreSQL\n- Product Owner\n- React\n- Security\n- ASP.NET\n\nMore:\n\nOEKO-TEX® is a scheme owner in the field of textiles and leather with headquarters in Zurich, Switzerland. Based on its broad expertise, OEKO-TEX® offers various certifications for textiles, clothing, leathe"
   },
   {
    "id": "j-5e9a416031",
@@ -672,12 +712,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -828,12 +868,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -963,12 +1003,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1004,7 +1044,7 @@
    "postedAt": null,
    "firstSeen": "2026-11-21T10:00:01.184Z",
    "lastSeen": "2026-12-18T10:00:00.661Z",
-   "online": true,
+   "online": false,
    "tier": 1,
    "score": 15,
    "junior": false,
@@ -1189,12 +1229,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_ALLpb3NZwHecFGs7kQ",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-28T10:00:00.482Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": 1,
    "score": 10,
@@ -1220,12 +1260,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1287,12 +1327,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Migros-Genossenschafts-Bund-Software-Engineer-Microsoft-Power-Platform",
-     "seenAt": "2026-12-18T10:00:00.661Z"
+     "seenAt": "2026-12-19T10:00:00.931Z"
     }
    ],
    "postedAt": "2026-01-15T10:10:33.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-18T10:00:00.661Z",
+   "lastSeen": "2026-12-19T10:00:00.931Z",
    "online": true,
    "tier": null,
    "score": 5,
