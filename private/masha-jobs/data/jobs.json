@@ -1,46 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T10:00:00.560Z",
+ "generatedAt": "2026-12-22T10:00:00.741Z",
  "jobs": [
-  {
-   "id": "j-4d6da682bc",
-   "title": "Junior Java Fullstack Engineer (Rail)",
-   "employer": "Zühlke",
-   "employerId": "zuehlke",
-   "newEmployer": false,
-   "place": "Schlieren",
-   "percent": null,
-   "lang": "en",
-   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Junior-Java-Fullstack-Engineer--Rail-_JR101025",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Junior-Java-Fullstack-Engineer--Rail-_JR101025",
-     "seenAt": "2026-12-08T10:00:00.589Z"
-    }
-   ],
-   "postedAt": "2026-11-30T00:00:00.000Z",
-   "firstSeen": "2026-11-30T10:00:01.258Z",
-   "lastSeen": "2026-12-08T10:00:00.589Z",
-   "online": false,
-   "tier": 2,
-   "score": 63,
-   "junior": true,
-   "stack": [
-    "java",
-    "spring boot",
-    "spring",
-    "typescript",
-    "azure"
-   ],
-   "green": [
-    "junior"
-   ],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of our rail-focused team, you will design & implement versatile customer projects that are tailored to customer needs using modern, agile project methods, primarily - but not exclusively - in the rail-sector.\n\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with deve"
-  },
   {
    "id": "j-914ab6e5ae",
    "title": "Young Professional Programm",
@@ -56,12 +17,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -162,12 +123,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-07T10:00:00.974Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -203,12 +164,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jRhanvsZNW9NHL8bNA",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-18T10:00:00.661Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -281,12 +242,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-12-16T09:57:06.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -387,12 +348,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/3ap-Softwareentwicklerin-80-100-Zrich",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-12-12T23:00:00.000Z",
    "firstSeen": "2026-12-13T10:00:01.152Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -433,12 +394,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Zrcher-Kantonalbank-Fullstack-Software-Engineer-mit-DevOps-Mindset-a-80--100",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-12-02T10:02:08.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 35,
@@ -474,12 +435,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/healthinal-Fullstack-Software-Engineer-80-100",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-12-16T02:09:19.000Z",
    "firstSeen": "2026-11-12T10:00:00.697Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 30,
@@ -522,12 +483,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/OEKO-TEX-AG-Software-Engineer",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-12-18T23:00:00.000Z",
    "firstSeen": "2026-12-19T10:00:00.931Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 30,
@@ -582,44 +543,6 @@
    "excerpt": "Standort: Belgrade\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe Role\nZühlke is building its AI Factory: a production line for software in which AI agents turn an approved requirement into a verified change. People set the target, agents do the work, people assure the result. No agent approves, merges or deploys. Every quality gate produces evidence, and a named person decides.\nAs an Agentic Software Engineer you join the core team that builds this system, takes it into client projects and pushes it to production. You own the outcome: what you build is used by client teams and delivers the value it was built for. You design "
   },
   {
-   "id": "j-500f66bf9a",
-   "title": "Java Fullstack Engineer",
-   "employer": "Zühlke",
-   "employerId": "zuehlke",
-   "newEmployer": false,
-   "place": "Schlieren",
-   "percent": null,
-   "lang": "en",
-   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
-     "seenAt": "2026-12-08T10:00:00.589Z"
-    }
-   ],
-   "postedAt": "2026-09-28T00:00:00.000Z",
-   "firstSeen": "2026-09-28T13:22:29.547Z",
-   "lastSeen": "2026-12-08T10:00:00.589Z",
-   "online": false,
-   "tier": 2,
-   "score": 28,
-   "junior": false,
-   "stack": [
-    "java",
-    "spring boot",
-    "spring",
-    "typescript",
-    "react",
-    "azure"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nJob Description\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with developers on your t"
-  },
-  {
    "id": "j-aea6a48ca2",
    "title": "React Frontend Engineer",
    "employer": "Zühlke",
@@ -671,12 +594,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -695,44 +618,6 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 100'000 - 120'000 per year\n\nRequirements:\n- Fundierte Erfahrung in Java/Kotlin (optional gerne auch Python)\n- Umfassende Erfahrung mit Spring (Boot) oder JEE\n- Umfassende Erfahrung mit Kafka Streams (und optional Flink)\n- Kenntnisse in Kubernetes/OpenShift + Docker und Cloud-Plattformen (AWS, Azure, GCP)\n- Praxiserfahrung mit CI/CD-Tools insbesondere GitLab (alternativ GitHub, Jenkins, AWS CodeBuild/CodePipeline, Azure DevOps)\n- Grundlagen der Softwarearchitektur und Clean Code\n-\n\nResponsibilities:\n- Konzeption und Entwicklung skalierbarer, cloud-nativer Anwendungen\n- Umsetzung von Data-streaming Applikationen unter Verwendung von Kafka (Streams) und Apache Flink\n- Implementierung von CI/CD-Pipelines und DevOps-Praktiken\n- Entwurf und Umsetzung von Software-Architekturen\n- Containerisierung bestehender und neuer Anwendungen\n- Enge Zusammenarbeit mit unseren Kunden zur Erarbeitung technischer Lösungen\n- Mitarbeit bei der Einführung und Integration von KI-Technologien in bestehende Systeme\n- Kontinuierliche Weiterentwicklung unserer internen Standards und Best Practices\n\nTechnologies:\n- AI\n- AWS\n- ArgoCD\n- Azure\n- CI/CD\n- Cloud\n- DevOps\n- Docker\n- Flink\n- GCP\n- Git\n- GitHub\n- GitLab\n- GitOps\n- IoT\n- Java\n- Jenkins\n- Kafka\n- Kotlin\n- Kubernetes\n- OpenShift\n- Python\n- Spring\n- Java EE\n- Podman\n- Spring Boot\n\nMore:\n\nPosition: Cloud Software Engineer\nOrt: Homeoffice ist grundsätzlich möglich, je nach Projekt kommt es zu Kundenterminen oder kundenseitigen Anwesenheitspfl"
-  },
-  {
-   "id": "j-e7af5abdc8",
-   "title": "DevOps // Cloud Software Engineer (50-100%)",
-   "employer": "Scalera AG",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    50,
-    100
-   ],
-   "lang": "en",
-   "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
-   "original": false,
-   "sources": [
-    {
-     "kind": "swissdevjobs",
-     "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
-     "seenAt": "2026-12-07T10:00:00.974Z"
-    }
-   ],
-   "postedAt": "2026-08-28T11:46:17.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T10:00:00.974Z",
-   "online": false,
-   "tier": null,
-   "score": 25,
-   "junior": false,
-   "stack": [
-    "postgresql",
-    "docker",
-    "azure"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Salary: CHF 90'000 - 120'000 per year\n\nRequirements:\n- To excel in this role, the ideal candidate should possess:\n- A minimum of four years of hands-on experience in DevOps and/or software engineering, especially in a complex and technical professional setting.\n- At least three years of experience with major public cloud services, particularly Google Cloud. (Other Clouds e.g. Azure, AWS are a plus.)\n- Expertise in Docker, Terraform, and Linux environments.\n- Familiarity with Python, particularly object-oriented programming, and preferably with Django web frameworks.\n- Proven track record in developing and maintaining automation tools for deployment, monitoring, and operational tasks.\n- Comprehensive knowledge of infrastructure as code principles, along with best practices in continuous integration and continuous deployment (CI/CD).\n- Demonstrated experience in formulating and executing disaster recovery strategies and performing system backups.\n- Capability in designing cloud-based systems that are highly available and fault-tolerant, utilizing tools such as load balancers, auto-scaling, and data replication services.\n- Expertise in setting up monitoring, logging, and alerting systems to ensure high operational standards.\n- A solid grasp of networking principles, database technologies, web technologies, and cybersecurity aspects.\n- Expertise in CI/CD and GitOps platforms, such as Github.\n- Direct involvement with agile development processes and a strong foundation in DevOps c"
   },
   {
    "id": "j-23588824d0",
@@ -827,12 +712,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -847,40 +732,6 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 120'000 - 140'000 per year\n\nRequirements:\n- • B.Sc./M.Sc. in Informatik oder einem äquivalenten Abschluss.\n- • Solide Programmiergrundlagen mit Schwerpunkt auf Java und dessen Umfeld.\n- • Nachgewiesene Erfahrung von mindestens 3 Jahren im Full-Stack mit einem starken Fokus auf die Entwicklung robuster und skalierbarer Webanwendungen. Erfahrung mit Frontend-Frameworks wie Angular ist äußerst wünschenswert.\n- • Sprachkenntnisse der deutschen Sprache auf mindestens B2-Niveau, um eine effektive Kommunikation mit Teammitgliedern und Stakeholdern zu gewährleisten.\n\nResponsibilities:\n- • Design und Implementierung neuer Softwarefunktionen\n- • Wartung und Optimierung bestehender Softwarekomponenten, proaktive Identifizierung von Verbesserungsmöglichkeiten und gegebenenfalls Refaktorisierung.\n- • Aktive Teilnahme an Architekturentscheidungen und Beitrag zum Design und zur Weiterentwicklung des Softwaresystems.\n- • Enge Zusammenarbeit mit interdisziplinären Teams, um eine nahtlose Integration und Bereitstellung von Softwareprojekten sicherzustellen.\n- • Übernahme von komplexen Aufgaben im Datenmanagement, Arbeit mit großen Datensätzen und Implementierung effizienter Lösungen für die Datenverarbeitung und -speicherung.\n\nTechnologies:\n- Angular\n- Cloud\n- Frontend\n- Java\n- microservices\n- Docker\n- Java EE\n- Kubernetes\n- Oracle\n- SQL\n- Spring\n- Fullstack\n\nMore:\n\nHaftungsausschluss: Bei diesen Stellenangeboten handelt es sich um aktuelle Möglichkeiten bei unseren Kunden, Schweiz"
-  },
-  {
-   "id": "j-300d8782a8",
-   "title": "Fullstack Software Engineer (Focus Frontend/Angular)",
-   "employer": "Zühlke",
-   "employerId": "zuehlke",
-   "newEmployer": false,
-   "place": "Schlieren",
-   "percent": null,
-   "lang": "en",
-   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
-     "seenAt": "2026-12-08T10:00:00.589Z"
-    }
-   ],
-   "postedAt": "2026-11-30T00:00:00.000Z",
-   "firstSeen": "2026-12-01T10:00:01.201Z",
-   "lastSeen": "2026-12-08T10:00:00.589Z",
-   "online": false,
-   "tier": 2,
-   "score": 18,
-   "junior": false,
-   "stack": [
-    "java",
-    "react"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\n\nHow you’ll make impact\n- You design and implement modern web applications with a strong focus on Angular, working closely with your team and customers to translate their needs into high-quality software solutions.\n- You take ownership of technical tasks from kick-off to rollout, collaborating closely with your team and project management.\n- You write clean, maintainable c"
   },
   {
    "id": "j-014f955c76",
@@ -962,12 +813,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1188,12 +1039,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_ALLpb3NZwHecFGs7kQ",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-11-28T10:00:00.482Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": 1,
    "score": 10,
@@ -1219,12 +1070,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1286,12 +1137,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Migros-Genossenschafts-Bund-Software-Engineer-Microsoft-Power-Platform",
-     "seenAt": "2026-12-21T10:00:00.560Z"
+     "seenAt": "2026-12-22T10:00:00.741Z"
     }
    ],
    "postedAt": "2026-01-15T10:10:33.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-21T10:00:00.560Z",
+   "lastSeen": "2026-12-22T10:00:00.741Z",
    "online": true,
    "tier": null,
    "score": 5,
